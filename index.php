@@ -168,7 +168,7 @@ while ($row = mysqli_fetch_assoc($result)) {
                         <img src="/assets/images/vehicles/<?php echo $vehicle['slug']; ?>.jpg" alt="Car thumbnail">
                     </div>
                     <?php if ($vehicle['has_discount'] === true) { ?>
-                        <div class="discount-text">7+ days are discounted</div>
+                        <!-- <div class="discount-text">7+ days are discounted</div> -->
                     <?php } ?>
                 </div>
             <?php } ?>

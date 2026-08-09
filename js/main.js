@@ -92,7 +92,9 @@ $(function () {
         location.href = `/book-now.php?itinerary[pickUpLocation]=${data.pickUpLocation}&itinerary[returnLocation]=${data.returnLocation}&itinerary[returnToSameLocation][checked]=${returnToSameLocation + 0}&itinerary[returnToSameLocation][value]=${returnToSameLocation ? "on" : "off"}&itinerary[pickUpDate][date]=${data.pickUpDate.date}&itinerary[pickUpDate][ts]=${data.pickUpDate.ts}&itinerary[pickUpDate][value]=${data.pickUpDate.value}&itinerary[pickUpDate][altValue]=${data.pickUpDate.altValue}&itinerary[returnDate][date]=${data.returnDate.date}&itinerary[returnDate][ts]=${data.returnDate.ts}&itinerary[returnDate][value]=${data.returnDate.value}&itinerary[returnDate][altValue]=${data.returnDate.altValue}&step=2&itinerary[days]=${data.days}`;
     });
 
-    $(".faq").on('click', function () {
+    $(".faq").on('click', function (e) {
+        // Let links inside an answer navigate without collapsing the answer first
+        if ($(e.target).closest('a').length) return;
         $(this).toggleClass('open');
         $(this).find('.faq-answer').slideToggle();
     });

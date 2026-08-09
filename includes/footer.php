@@ -49,13 +49,15 @@
                         <li><a href="/book-now.php">Book Now</a></li>
                         <li><a href="/about.php">About Us / Antigua</a></li>
                         <li><a href="/faq.php">FAQ</a></li>
+                        <li><a href="/terms.php">Terms &amp; Conditions</a></li>
+                        <li><a href="/terms.php#insurance-rates">Insurance Rates</a></li>
                         <li><a href="/contact.php">Contact</a></li>
                     </ul>
                 </div>
             </div>
         </div>
 
-        <div id="copyright">© <?php echo date('Y'); ?> RL Rentals Antigua   |   US$ to EC$ Exchange at 2.7169   |   For discounted rate, enter 2 or more days.</div>
+        <div id="copyright">© <?php echo date('Y'); ?> RL Rentals Antigua   |   US$ to EC$ Exchange at 2.7169   |   For discounted rate, enter 2 or more days.   |   Rates are exclusive of ABST (17%).</div>
     </div>
 
 </footer>

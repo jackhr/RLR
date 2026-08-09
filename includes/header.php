@@ -68,6 +68,7 @@ $title = isset($title_suffix) ? $base_title .= " | " . $title_suffix : $title;
                 <a href="/book-now.php">Book Now</a>
                 <a href="/about.php">About Us / Antigua</a>
                 <a href="/faq.php">FAQ</a>
+                <a href="/terms.php">Terms</a>
                 <a href="/contact.php">Contact</a>
             </nav>
 
@@ -89,6 +90,7 @@ $title = isset($title_suffix) ? $base_title .= " | " . $title_suffix : $title;
                     <a href="/book-now.php">Book Now</a>
                     <a href="/about.php">About Us / Antigua</a>
                     <a href="/faq.php">FAQ</a>
+                    <a href="/terms.php">Terms &amp; Conditions</a>
                     <a href="/contact.php">Contact</a>
                 </nav>
             </div>

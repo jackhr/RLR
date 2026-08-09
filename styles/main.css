@@ -330,7 +330,7 @@ header div.inner nav {
     display    : flex;
     align-items: center;
     margin-left: auto;
-    gap        : 48px;
+    gap        : clamp(20px, 3.2vw, 48px);
     font-weight: 700;
     font-size  : 20px;
 }

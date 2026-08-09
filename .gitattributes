@@ -40,3 +40,6 @@ assets/images/vehicles/archive-2024-06-12/toyota_rav4.jpg filter=lfs diff=lfs me
 assets/images/vehicles/archive-2024-06-12/toyota_vitz_1.jpg filter=lfs diff=lfs merge=lfs -text
 assets/images/vehicles/archive-2024-06-12/toyota_vitz_2.jpg filter=lfs diff=lfs merge=lfs -text
 assets/images/vehicles/archive-2024-06-12/toyota_yaris.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/vehicles/suzuki_jimny.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/vehicles/ford_bronco_hard_top.jpg filter=lfs diff=lfs merge=lfs -text
+assets/images/vehicles/hyundai_tucson.jpg filter=lfs diff=lfs merge=lfs -text
