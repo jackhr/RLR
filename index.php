@@ -47,8 +47,8 @@ while ($row = mysqli_fetch_assoc($result)) {
                     </svg>
                 </div>
                 <div class="feature-info">
-                    <h2>Add-On Options</h2>
-                    <p>When available, we offer complementary child safety seats & GPS turn-by-turn navigation. If interested, please let us know when making your booking. Maps of Antigua are also provided in every vehicle. Child seats are recommended by Law for children under the age of four.</p>
+                    <h2>Navigation</h2>
+                    <p>To navigate the island, once you arrive, please download the offline map of Antigua on Google Maps. You will be able to navigate the island from your mobile phone without the use of mobile data.</p>
                 </div>
             </div>
             <div class="feature-container">
