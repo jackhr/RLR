@@ -27,8 +27,6 @@ include_once 'includes/header.php';
                     <li>Courteous, professional, concierge service</li>
                     <li>Pick up and drop offs at the airport or any location most convenient to you</li>
                     <li>Clean, well maintained & fuelled vehicles</li>
-                    <li>FREE car seats upon availability</li>
-                    <li>FREE turn-by-turn GBP’s upon availability</li>
                     <li>FREE cancellations</li>
                     <li>Taxi/VIP transportation upon request*</li>
                 </ul>
