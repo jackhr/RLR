@@ -6,8 +6,10 @@
  *   $description  meta description (optional)
  *   $styles       extra stylesheets in public/assets/css/ (optional), e.g. ['faq']
  *
- * The whole site is noindex, as the old site was: say so in the README before changing it.
+ * Search engines may list the site on production only: every page outside production (staging, local) and the
+ * 404 page say noindex. The old site was noindex everywhere by mistake; dropped at the cutover (2026-12-24).
  */
+$noindex = ($page ?? '') === 'not-found' || !Core\Config::isProduction();
 $company = (string) Core\Config::get('app.name');
 $description = $description ?? "Welcome to $company. We offer a wide selection of vehicles for rent. Book your car today!";
 $title = $company . (isset($titleSuffix) ? ' | ' . $titleSuffix : '');
@@ -27,7 +29,7 @@ $nav = [
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-    <meta name="robots" content="noindex">
+    <meta name="robots" content="<?= $noindex ? 'noindex, nofollow' : 'index, follow' ?>">
     <meta name="keywords" content="antigua, antigua and barbuda, antigua rentals, st. john's, car rental, car hire, vehicle rental, car rental near me, airport car rental, cheap car rental, car booking, online car rental, city car rental, car rental services, weekend car rental, business car hire, caribbean rentals">
     <meta name="description" content="<?= e($description) ?>">
     <meta property="og:title" content="<?= e($company) ?>">

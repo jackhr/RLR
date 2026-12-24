@@ -12,8 +12,10 @@ not tell this site its prices, so **when a price changes in HQ, change it in the
 the pages is plain HTML in `app/pages/`. Built on Tropical core (`core/`, see `core/VERSION`); the rules every
 site follows are in `core/STANDARD.md`.
 
-The whole site carries `<meta name="robots" content="noindex">`, as the old site did, so search engines do not
-list it. That is in `app/partials/header.php`; remove it there if the site should be found on Google.
+Search engines may list the site on production: pages say `index, follow` there, and `noindex, nofollow` on
+staging, locally and on the 404 page (`app/partials/header.php`). Staging also sends an `X-Robots-Tag` header on
+every response (core and `public/.htaccess`). The old site was noindex everywhere by mistake; that ended with the
+move to this code. `public/sitemap.xml` lists the public pages; keep it in step when a page is added.
 
 ## 2. Where it lives
 
